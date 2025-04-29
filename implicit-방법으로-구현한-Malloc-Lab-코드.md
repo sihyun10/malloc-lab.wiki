@@ -233,3 +233,9 @@ static void place(void *bp, size_t asize) {
   }
 }
 ```
+
+---
+
+#### 채점 결과  
+
+![image](https://github.com/user-attachments/assets/63b271fc-8db9-4f95-8224-eee86945652f)
