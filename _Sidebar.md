@@ -9,3 +9,9 @@
 ## 키워드
 
 * [메모리 할당 방식 (First Fit, Next Fit, Best Fit)](https://github.com/sihyun10/malloc-lab/wiki/%EB%A9%94%EB%AA%A8%EB%A6%AC-%ED%95%A0%EB%8B%B9-%EB%B0%A9%EC%8B%9D-(First-Fit,-Next-Fit,-Best-Fit))
+
+---
+
+## Malloc Lab 구현한 코드  
+
+* [Implicit 방법 (묵시적)](https://github.com/sihyun10/malloc-lab/wiki/implicit-%EB%B0%A9%EB%B2%95%EC%9C%BC%EB%A1%9C-%EA%B5%AC%ED%98%84%ED%95%9C-Malloc-Lab-%EC%BD%94%EB%93%9C)
